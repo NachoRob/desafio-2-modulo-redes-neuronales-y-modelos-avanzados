@@ -94,4 +94,3 @@ proyecto/
 ## Autor
 
 Ignacio Robles  
-G-115 Data Science
